@@ -1,0 +1,14 @@
+#EXTM3U
+#PLAYLIST:BBC 1080 Speed Test 2026-12-24 1720
+#EXTINF:-1,BBC World Service A
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/37272aac-e578-4a54-b7d1-fc190a4c1732/5.m3u8
+#EXTINF:-1,BBC World Service B
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/e9dc03bc-2963-4dbf-836f-d4a403ae3014/5.m3u8
+#EXTINF:-1,BBC World Service F
+https://wurlrainbowmedia.global.transmit.live/us-west-2-b/manifest/68c49fa109574e8405506cb6/b3369a5d-7e1a-462b-b8d8-3239b87da4e2/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/video-avc1.640029-mp4a.40.2-5.m3u8?h=1080&sessionStart=1798117245772&tlSession=sgcirMQ1qvNfXd75Knya_I1UuKsrUaoCMHNM933zpqd-6RT1NCd5P4VXfzxQAzaH4w3SDA4ywx0O4z_Tfbz3T8SR5Y2vNlNIRBasvNOukB0YFgZH9XFwpa4GyAW4hxdCqxwJeE1A1HAAST32A-PqicM53wsP3oR2faW2RuZWFWaYHVwMqD8ARYPeZRHA7KZkRQYYNkchGFjVFYLk2o8b6aKeS5R-1hXbo8pEJBNhd4FcJE2Y2n853K03IOEP53cvKE70hZ8DpK7zlu2_L8jZv-gpet9tXBx4BJBlynmrcFXsGp7U-xn-wpOUrnk8rl5uJQ1z89Qu5DE5j7_9L38ss2u_e9SOTNkCC6bLjVADlsMR00xg0DVuBFHk9Tb6nnPEQD4a9xlp7JTucfvkd8kS5ZcQSEG0Xa4&tlSessionVer=2&uid=__USER_ID__&w=1920
+#EXTINF:-1,BBC World Service G
+https://raw.githubusercontent.com/imranhaf/imranhaf/main/bbc-g-1080-only-20261224-0717.mpd
+#EXTINF:-1,BBC World Service H
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+#EXTINF:-1,BBC World Service I
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
