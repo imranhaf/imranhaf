@@ -1,0 +1,24 @@
+#EXTM3U
+#PLAYLIST:Yesterday ABCI A F Locked1080 2026-12-24 1747
+#EXTINF:-1,Aljazeera
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
+#EXTINF:-1,BBC World Service A
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/bdfad167-9323-42c9-9f99-f2b508c0355a/5.m3u8
+#EXTINF:-1,BBC World Service B
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/e9dc03bc-2963-4dbf-836f-d4a403ae3014/5.m3u8
+#EXTINF:-1,BBC World Service C
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+#EXTINF:-1,BBC World Service D
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1,BBC World Service E
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/iptv_hd_abr_v1.m3u8
+#EXTINF:-1,BBC World Service F
+https://wurlrainbowmedia.global.transmit.live/us-west-2-a/manifest/68c49fa109574e8405506cb6/d45437e5-e50e-4e35-9cdb-a693f1e33654/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/video-avc1.640029-mp4a.40.2-5.m3u8?h=1080&sessionStart=1798155997112&tlSession=mbdiPcfMMxbgs1EdiA29eG2Za3E9crmaMJgZicNrojgdJtcoLAmIvuOGA29OGB1s9M42DuCjZStHCC1UkZGYtd2Zul5e-jFoxio4AGIPpXCt31Dg-F9ENXar_g4AJS5toJC9mDKmJ4apxa3CuBQAQwt1w11CVPX61r9eBQvvbUAIGR9YemIsaqQrs_5a7mXWOpUkkM2eAMkHIlVNk4f8AB9Y93-WVPsj7WqdK-nsNkRldO4F9MX7EaNpGrN_K7P7vSjf52Et4iFVHFv0aBmlGUvD2PmMMRmR-CKUMDyohJpsmaG0qfIiZwJZ9Ryw-DesYb4j2V-YQwZIOPvhv62xnXpihIzpEz3hwop6F1gXYI6ix2_MROyZbdC-_AyneWttTHLOY_k_VAkQsEy8ANrB-E9BjeIaXqo&tlSessionVer=2&uid=__USER_ID__&w=1920
+#EXTINF:-1,BBC World Service G
+https://vs-cmaf-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/hevc_iptv_mse_v0.mpd
+#EXTINF:-1,BBC World Service H
+http://23.237.104.106:8080/USA_BBC_NEWS/index.m3u8
+#EXTINF:-1,BBC World Service I
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
+#EXTINF:-1,CNN
+https://d3bp6dwmpbdajl.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/a6e74680-bdc2-4f04-a361-dd8100c2de64/0.m3u8
