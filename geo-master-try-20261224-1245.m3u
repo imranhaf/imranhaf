@@ -1,0 +1,14 @@
+#EXTM3U
+#PLAYLIST:Geo Master Try 2026-12-24 1245 Geo+4English
+#EXTINF:-1,Aljazeera
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
+#EXTINF:-1,BBC World Service B
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/e9dc03bc-2963-4dbf-836f-d4a403ae3014/5.m3u8
+#EXTINF:-1,BBC World Service G
+https://raw.githubusercontent.com/imranhaf/imranhaf/main/bbc-g-1080-only-20261224-0717.mpd
+#EXTINF:-1,CNN
+https://d3bp6dwmpbdajl.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/a6e74680-bdc2-4f04-a361-dd8100c2de64/0.m3u8
+#EXTINF:-1,Geo News Master
+https://manifest.googlevideo.com/api/manifest/hls_variant/expire/1798159185/ei/8WYta4DDGISVsfIPiLSM4A8/ip/2a04%3A4e41%3A20%3A5c9f%3A%3A988%3Adc9f/id/t3fvgmDDmdc.133/source/yt_live_broadcast/requiressl/yes/xpc/EgVo2aDSNQ%3D%3D/hfr/1/playlist_duration/30/manifest_duration/30/maudio/1/gcr/us/ss/1/ssa/1/bui/AZIlyCikSpO0VWilIGHkSCGNTicxqywdgmxn9qAQltTGnbaMhPBGinwqlpK3hJhE9rJBuGIBV8_scOMI/spc/nfZ8ZkWQz9F0MNEEmQ8h4GOv1J-cZ9sHS4jVl4yFlLUidRsOCi4fEA_Mzr8j/vprv/1/go/1/rqh/5/reg/0/pacing/0/epbp/1/nvgoi/1/ncsapi/1/keepalive/yes/fexp/51565115%2C52227521/dover/11/itag/0/playlist_type/DVR/sparams/expire%2Cei%2Cip%2Cid%2Csource%2Crequiressl%2Cxpc%2Chfr%2Cplaylist_duration%2Cmanifest_duration%2Cmaudio%2Cgcr%2Css%2Cssa%2Cbui%2Cspc%2Cvprv%2Cgo%2Crqh%2Creg%2Citag%2Cplaylist_type/sig/AE0s2JYwRQIgUH9_D_he_O55UlIbCDcb2Y60_lXbRDw2D4e5i8KUQWwCIQDtmBrjg6q_X4uDQIVfT7EWF_P1egzJL1TsyhzA-pmVFQ%3D%3D/file/index.m3u8
+#EXTINF:-1,Geo News 480
+https://manifest.googlevideo.com/api/manifest/hls_playlist/expire/1798159185/ei/8WYta4DDGISVsfIPiLSM4A8/ip/2a04:4e41:20:5c9f::988:dc9f/id/t3fvgmDDmdc.133/itag/94/source/yt_live_broadcast/requiressl/yes/ratebypass/yes/live/1/sgoap/gir%3Dyes%3Bitag%3D140/sgovp/gir%3Dyes%3Bitag%3D135/rqh/1/hls_chunk_host/rr4---sn-vgqsrnez.googlevideo.com/xpc/EgVo2aDSNQ%3D%3D/playlist_duration/30/manifest_duration/30/gcr/us/ss/1/ssa/1/bui/AZIlyCikSpO0VWilIGHkSCGNTicxqywdgmxn9qAQltTGnbaMhPBGinwqlpK3hJhE9rJBuGIBV8_scOMI/spc/nfZ8ZkWQz9F0MNEEmQ8h4GOv1J-cZ9sHS4jVl4yFlLUidRsOCi4fEA_Mzr8j/vprv/1/reg/0/playlist_type/DVR/initcwndbps/1825750/met/1798137909,/mh/p1/mip/2a04:4e41:4:661c::acb5:e61c/mm/44/mn/sn-vgqsrnez/ms/lva/mv/m/mvi/4/pl/49/rms/lva,lva/dover/11/pacing/0/epbp/1/keepalive/yes/fexp/51565115,52227521/mt/1798137421/sparams/expire,ei,ip,id,itag,source,requiressl,ratebypass,live,sgoap,sgovp,rqh,xpc,playlist_duration,manifest_duration,gcr,ss,ssa,bui,spc,vprv,reg,playlist_type/sig/AE0s2JYwRQIgS3IIBmzA6ossHXOZykA1AKUrX2my4gw3_e0BuzycpzMCIQCwirzK8RvQHUDGJvB-YG-m1Npg1-Lx3jhv_ntxUIx7cg%3D%3D/lsparams/hls_chunk_host,initcwndbps,met,mh,mip,mm,mn,ms,mv,mvi,pl,rms/lsig/APaTxxMwRQIgAmpDIwr5zOY7fsYm8bzZcIerpId6nF1ioGXErL-WvN0CIQDG2WfM_-SpOQg7ThuAlxt56PrxFo649Vg2nnG9T873pQ%3D%3D/playlist/index.m3u8
