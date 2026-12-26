@@ -1,0 +1,24 @@
+#EXTM3U
+#PLAYLIST:News BBC A-I HD Start 2026-12-25 2143
+#EXTINF:-1,Aljazeera
+https://live-hls-apps-aje-fa.getaj.net/AJE/01.m3u8
+#EXTINF:-1,BBC World Service A
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/bcac9229-d8eb-4457-98a0-f9a60b5b0921/5.m3u8
+#EXTINF:-1,BBC World Service B
+https://b638a299.wurl.com/manifest/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQkJDTmV3c19ITFM/e9dc03bc-2963-4dbf-836f-d4a403ae3014/5.m3u8
+#EXTINF:-1,BBC World Service C
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8?bitrate=5192000&audioId=1&videoId=4
+#EXTINF:-1,BBC World Service D
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1,BBC World Service E
+https://vs-hls-push-ww-live.akamaized.net/x=4/i=urn:bbc:pips:service:bbc_news_channel_hd/t=3840/v=pv14/b=5070016/main.m3u8
+#EXTINF:-1,BBC World Service F
+https://wurlrainbowmedia.global.transmit.live/us-west-2-b/manifest/68c49fa109574e8405506cb6/2f449300-9339-493b-860b-5889ab411ae0/v1/amcnetworks_bbcnews_1/lg_us/latest/main/hls/video-avc1.640029-mp4a.40.2-5.m3u8?h=1080&sessionStart=1798256633565&tlSession=kW67UtLksHijL0A5QzGJDmbhRDUlp0WuyW7-eUVMK_CvpQaE6gAKgyQFWS1qM0rdBxyvuHFSHN8-jUvZbSmGBQwXqXW2q8BzzMSIZCbWrquy-vdWJOqZgYjAIwRyTxRqCmPAvbruTLB6Oif_UQtsVqDi27NbDvsYJnMUqtOcG8jrReq5U6DJyE9wbPVnAMKU-vEkVabvkroogn9dDj9utbgbl9YomZBgKez3iPX_XSj0CQjjCJAgLRZLPsSMfMAjwofviTeprNTBY7X7d-gDO3cY7G-yHy0iS9s74UA2bX5cvm8zYQOJvvjw4Vb0hNbv668HziWdJs8xM9VnyAEy80wE2VKp_lE0iKCxhfMC39F3wtWp5tkEatn1mFpI9hehbmw69g99fH0cWga_HukwQdg9_4EvIUo&tlSessionVer=2&uid=__USER_ID__&w=1920
+#EXTINF:-1,BBC World Service G
+https://raw.githubusercontent.com/imranhaf/imranhaf/main/bbc-g-1080-only-20261224-0717.mpd
+#EXTINF:-1,BBC World Service H
+http://23.237.104.106:8080/USA_BBC_NEWS/tracks-v1a1/mono.m3u8
+#EXTINF:-1,BBC World Service I
+https://dash2.antik.sk/live/test_bbc_world/playlist.m3u8
+#EXTINF:-1,CNN
+https://d3bp6dwmpbdajl.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/81f6ba78-8f66-4651-8690-4c5107140660/0.m3u8
